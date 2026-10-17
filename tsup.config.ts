@@ -72,6 +72,7 @@ export default defineConfig({
     "competitor/claim-utils": "src/competitor/claim-utils.ts",
     "competitor/hiring-chart-utils": "src/competitor/hiring-chart-utils.ts",
     "competitor/job-functions": "src/competitor/job-functions.ts",
+    "competitor/role-families": "src/competitor/role-families.ts",
     "competitor/kpi-utils": "src/competitor/kpi-utils.ts",
     tokens: "src/design-system/tokens/index.ts",
   },

@@ -2,6 +2,7 @@ export * from "./claim-utils";
 export { ClaimTimeline } from "./ClaimTimeline";
 export * from "./kpi-utils";
 export * from "./job-functions";
+export * from "./role-families";
 export { KpiCard } from "./KpiCard";
 export { CompetitorLogo } from "./CompetitorLogo";
 export * from "./hiring-chart-utils";

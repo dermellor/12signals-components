@@ -51,6 +51,7 @@ export { ABTestGroup, AB_TEST_COLORS, AB_TEST_SETTLE_CAP_DAYS, AB_TEST_SETTLE_FA
 export { ClaimTimeline } from './competitor/ClaimTimeline.js';
 export { CATEGORY_LABELS, KPI_CATEGORIES, KpiCategoryDef, KpiEntry, KpiSnapshot, formatKpiValue, getCustomers, getEmployees, getKpiSnapshot, getRevenue, getRevenueGrowthYoY, qualifierPrefix } from './competitor/kpi-utils.js';
 export { JOB_FUNCTION_LABELS, JOB_FUNCTION_VARIANT_MAP, JobFunctionVariant, UNKNOWN_JOB_FUNCTION_CODE } from './competitor/job-functions.js';
+export { PAGE_ELIGIBLE_FAMILIES, ROLE_FAMILIES, RoleFamily, RoleFamilyDefinition, codesForFamily, familyForCode, groupCountsByFamily, isPageEligibleFamily } from './competitor/role-families.js';
 export { KpiCard } from './competitor/KpiCard.js';
 export { CompetitorLogo } from './competitor/CompetitorLogo.js';
 export { JobFunctionMeta, JobLifecycleInput, WeeklyJobPoint, addDays, addWeeks, buildWeeklyJobData, formatJobCount, getIsoWeekMeta, startOfIsoWeek } from './competitor/hiring-chart-utils.js';
