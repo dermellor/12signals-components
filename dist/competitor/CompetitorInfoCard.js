@@ -1,7 +1,7 @@
 import {
   CompetitorInfoCard
-} from "../chunk-A52TU3AK.js";
-import "../chunk-OO3JNWQC.js";
+} from "../chunk-QRO52WMB.js";
+import "../chunk-D6XW5HI5.js";
 import "../chunk-MTQGJRER.js";
 import "../chunk-LPOOXJF6.js";
 export {

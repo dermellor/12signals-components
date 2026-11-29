@@ -2225,3 +2225,5 @@
   .ds-claim-timeline-mobile { display: flex; }
   .ds-claim-timeline-desktop { display: none; }
 }
+
+.ds-CardFooter { padding: var(--space-xl); border-top: 1px solid var(--color-border-default); }

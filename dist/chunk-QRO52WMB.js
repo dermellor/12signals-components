@@ -1,6 +1,6 @@
 import {
   Card
-} from "./chunk-OO3JNWQC.js";
+} from "./chunk-D6XW5HI5.js";
 import {
   Text
 } from "./chunk-MTQGJRER.js";
@@ -87,4 +87,4 @@ function CompetitorInfoCard({
 export {
   CompetitorInfoCard
 };
-//# sourceMappingURL=chunk-A52TU3AK.js.map
+//# sourceMappingURL=chunk-QRO52WMB.js.map

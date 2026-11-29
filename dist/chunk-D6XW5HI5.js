@@ -37,6 +37,10 @@ function CardContent({ children, className, ...rest }) {
   const cn = ["ds-CardContent", className].filter(Boolean).join(" ");
   return /* @__PURE__ */ jsx("div", { className: cn, ...rest, children });
 }
+function CardFooter({ children, className, ...rest }) {
+  const cn = ["ds-CardFooter", className].filter(Boolean).join(" ");
+  return /* @__PURE__ */ jsx("div", { className: cn, ...rest, children });
+}
 function CardTitle({
   as,
   children,
@@ -47,9 +51,9 @@ function CardTitle({
   const cn = ["ds-CardTitle", className].filter(Boolean).join(" ");
   return /* @__PURE__ */ jsx(Comp, { className: cn, ...rest, children });
 }
-var Card = Object.assign(CardRoot, { Header: CardHeader, Content: CardContent, Title: CardTitle });
+var Card = Object.assign(CardRoot, { Header: CardHeader, Content: CardContent, Footer: CardFooter, Title: CardTitle });
 
 export {
   Card
 };
-//# sourceMappingURL=chunk-OO3JNWQC.js.map
+//# sourceMappingURL=chunk-D6XW5HI5.js.map

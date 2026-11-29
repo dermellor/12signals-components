@@ -17,17 +17,17 @@ import {
 } from "./chunk-5K2NGWFL.js";
 import {
   CompetitorInfoCard
-} from "./chunk-A52TU3AK.js";
+} from "./chunk-QRO52WMB.js";
 import {
   CompetitorLogo
 } from "./chunk-BSRJARWJ.js";
 import {
   HiringOverview,
   buildCategorySegments
-} from "./chunk-XVEINTNP.js";
+} from "./chunk-MORHCDVO.js";
 import {
   KpiCard
-} from "./chunk-3NWZIDMT.js";
+} from "./chunk-IYEJBN4J.js";
 import {
   CATEGORY_LABELS,
   KPI_CATEGORIES,
@@ -220,10 +220,10 @@ import {
 } from "./chunk-ACQ5272V.js";
 import {
   ActivityCard
-} from "./chunk-QRF6BE3R.js";
+} from "./chunk-AGWKTJ7V.js";
 import {
   Card
-} from "./chunk-OO3JNWQC.js";
+} from "./chunk-D6XW5HI5.js";
 import {
   Text
 } from "./chunk-MTQGJRER.js";

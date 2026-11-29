@@ -11,7 +11,7 @@ import {
 } from "./chunk-CL3B7R6Z.js";
 import {
   Card
-} from "./chunk-OO3JNWQC.js";
+} from "./chunk-D6XW5HI5.js";
 import {
   Text
 } from "./chunk-MTQGJRER.js";
@@ -162,4 +162,4 @@ export {
   buildCategorySegments,
   HiringOverview
 };
-//# sourceMappingURL=chunk-XVEINTNP.js.map
+//# sourceMappingURL=chunk-MORHCDVO.js.map

@@ -64,6 +64,13 @@ function CardContent({ children, className, ...rest }: React.HTMLAttributes<HTML
   );
 }
 
+function CardFooter({ children, className, ...rest }: React.HTMLAttributes<HTMLDivElement>) {
+  const cn = ["ds-CardFooter", className].filter(Boolean).join(" ");
+  return (
+    <div className={cn} {...rest}>{children}</div>
+  );
+}
+
 type CardTitleProps<T extends keyof JSX.IntrinsicElements = "h3"> = {
   as?: T;
 } & React.ComponentPropsWithoutRef<T>;
@@ -83,4 +90,4 @@ function CardTitle<T extends keyof JSX.IntrinsicElements = "h3">({
   );
 }
 
-export const Card = Object.assign(CardRoot, { Header: CardHeader, Content: CardContent, Title: CardTitle });
+export const Card = Object.assign(CardRoot, { Header: CardHeader, Content: CardContent, Footer: CardFooter, Title: CardTitle });
