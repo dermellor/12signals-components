@@ -5,14 +5,15 @@ function Badge({
   variant = "solid",
   tone = "solid",
   size = "md",
+  className,
   children,
   ...rest
 }) {
   const Comp = as || "span";
-  return /* @__PURE__ */ jsx(Comp, { className: "ds-Badge", "data-variant": variant, "data-tone": tone, "data-size": size, ...rest, children });
+  return /* @__PURE__ */ jsx(Comp, { className: ["ds-Badge", className].filter(Boolean).join(" "), "data-variant": variant, "data-tone": tone, "data-size": size, ...rest, children });
 }
 
 export {
   Badge
 };
-//# sourceMappingURL=chunk-O7AERZ63.js.map
+//# sourceMappingURL=chunk-STJ72HUR.js.map

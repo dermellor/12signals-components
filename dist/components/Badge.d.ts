@@ -7,6 +7,6 @@ type BadgeProps<T extends keyof JSX.IntrinsicElements = "span"> = {
     tone?: "solid" | "subtle";
     size?: "sm" | "md";
 } & React.ComponentPropsWithoutRef<T>;
-declare function Badge<T extends keyof JSX.IntrinsicElements = "span">({ as, variant, tone, size, children, ...rest }: BadgeProps<T>): react_jsx_runtime.JSX.Element;
+declare function Badge<T extends keyof JSX.IntrinsicElements = "span">({ as, variant, tone, size, className, children, ...rest }: BadgeProps<T>): react_jsx_runtime.JSX.Element;
 
 export { Badge };

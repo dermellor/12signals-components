@@ -7,7 +7,7 @@ import {
 } from "./chunk-MTQGJRER.js";
 import {
   Badge
-} from "./chunk-O7AERZ63.js";
+} from "./chunk-STJ72HUR.js";
 
 // src/competitor/ClaimTimeline.tsx
 import { Fragment, jsx, jsxs } from "react/jsx-runtime";
@@ -283,4 +283,4 @@ function ClaimTimeline({
 export {
   ClaimTimeline
 };
-//# sourceMappingURL=chunk-5K2NGWFL.js.map
+//# sourceMappingURL=chunk-KGOLWME5.js.map

@@ -6,6 +6,6 @@ type AlertProps = {
     title?: React.ReactNode;
     children?: React.ReactNode;
 } & React.HTMLAttributes<HTMLDivElement>;
-declare function Alert({ variant, title, children, ...rest }: AlertProps): react_jsx_runtime.JSX.Element;
+declare function Alert({ variant, title, children, className, ...rest }: AlertProps): react_jsx_runtime.JSX.Element;
 
 export { Alert };

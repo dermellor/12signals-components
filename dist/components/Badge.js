@@ -1,6 +1,6 @@
 import {
   Badge
-} from "../chunk-O7AERZ63.js";
+} from "../chunk-STJ72HUR.js";
 export {
   Badge
 };

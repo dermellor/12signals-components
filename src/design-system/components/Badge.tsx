@@ -12,12 +12,13 @@ export function Badge<T extends keyof JSX.IntrinsicElements = "span">({
   variant = "solid",
   tone = "solid",
   size = "md",
+  className,
   children,
   ...rest
 }: BadgeProps<T>) {
   const Comp = (as || "span") as React.ElementType;
   return (
-    <Comp className="ds-Badge" data-variant={variant} data-tone={tone} data-size={size} {...rest}>
+    <Comp className={["ds-Badge", className].filter(Boolean).join(" ")} data-variant={variant} data-tone={tone} data-size={size} {...rest}>
       {children}
     </Comp>
   );
