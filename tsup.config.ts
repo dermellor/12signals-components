@@ -24,6 +24,7 @@ export default defineConfig({
     "components/Breadcrumb": "src/design-system/components/Breadcrumb.tsx",
     "components/Button": "src/design-system/components/Button.tsx",
     "components/Card": "src/design-system/components/Card.tsx",
+    "components/Checkbox": "src/design-system/components/Checkbox.tsx",
     "components/DateTimeInput": "src/design-system/components/DateTimeInput.tsx",
     "components/DateTimeModalInput": "src/design-system/components/DateTimeModalInput.tsx",
     "components/DevButton": "src/design-system/components/DevButton.tsx",

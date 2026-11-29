@@ -40,3 +40,4 @@ export * from "./Heading";
 export * from "./Logo";
 export * from "./Wordmark";
 export * from "./Breadcrumb";
+export * from "./Checkbox";

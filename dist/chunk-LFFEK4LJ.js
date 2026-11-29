@@ -1,16 +1,16 @@
 import {
   FilterEditor
-} from "./chunk-QDUCQUHG.js";
+} from "./chunk-NWQQMXPA.js";
+import {
+  makeNamedFilter,
+  summarizeFilter
+} from "./chunk-2WQXNSZC.js";
 import {
   resolveFilterBarLabels
 } from "./chunk-BGFRAABE.js";
 import {
   FilterBadge
 } from "./chunk-6VT2LBFU.js";
-import {
-  makeNamedFilter,
-  summarizeFilter
-} from "./chunk-2WQXNSZC.js";
 
 // src/design-system/components/filters/FilterBar.tsx
 import * as React from "react";
@@ -105,4 +105,4 @@ function FilterBar({
 export {
   FilterBar
 };
-//# sourceMappingURL=chunk-ELMCSO63.js.map
+//# sourceMappingURL=chunk-LFFEK4LJ.js.map

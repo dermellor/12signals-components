@@ -46,6 +46,7 @@ export { Heading } from './components/Heading.js';
 export { LOGO_VARIANTS, Logo } from './components/Logo.js';
 export { Wordmark } from './components/Wordmark.js';
 export { Breadcrumb, BreadcrumbItem } from './components/Breadcrumb.js';
+export { Checkbox } from './components/Checkbox.js';
 export { tokens } from './tokens.js';
 export { ABTestGroup, AB_TEST_COLORS, AB_TEST_SETTLE_CAP_DAYS, AB_TEST_SETTLE_FACTOR, AB_TEST_SETTLE_FLOOR_DAYS, ClaimRange, NormalClaimEntry, TimelineEntry, claimCompareKey, detectABTestGroups } from './competitor/claim-utils.js';
 export { ClaimTimeline } from './competitor/ClaimTimeline.js';

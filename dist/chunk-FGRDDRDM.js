@@ -1,11 +1,11 @@
 import {
-  formatKpiValue,
-  qualifierPrefix
-} from "./chunk-OCIO7S25.js";
-import {
   JOB_FUNCTION_LABELS,
   JOB_FUNCTION_VARIANT_MAP
 } from "./chunk-7P3TCSGI.js";
+import {
+  formatKpiValue,
+  qualifierPrefix
+} from "./chunk-OCIO7S25.js";
 import {
   Tooltip
 } from "./chunk-CL3B7R6Z.js";
@@ -162,4 +162,4 @@ export {
   buildCategorySegments,
   HiringOverview
 };
-//# sourceMappingURL=chunk-MORHCDVO.js.map
+//# sourceMappingURL=chunk-FGRDDRDM.js.map
