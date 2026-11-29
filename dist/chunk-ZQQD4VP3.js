@@ -1,4 +1,7 @@
 import {
+  FilterBadge
+} from "./chunk-6VT2LBFU.js";
+import {
   FilterEditor
 } from "./chunk-NWQQMXPA.js";
 import {
@@ -8,9 +11,6 @@ import {
 import {
   resolveFilterBarLabels
 } from "./chunk-BGFRAABE.js";
-import {
-  FilterBadge
-} from "./chunk-6VT2LBFU.js";
 
 // src/design-system/components/filters/FilterBar.tsx
 import * as React from "react";
@@ -105,4 +105,4 @@ function FilterBar({
 export {
   FilterBar
 };
-//# sourceMappingURL=chunk-LFFEK4LJ.js.map
+//# sourceMappingURL=chunk-ZQQD4VP3.js.map

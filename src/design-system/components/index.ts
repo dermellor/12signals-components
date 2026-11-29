@@ -41,3 +41,4 @@ export * from "./Logo";
 export * from "./Wordmark";
 export * from "./Breadcrumb";
 export * from "./Checkbox";
+export * from "./Switch";
