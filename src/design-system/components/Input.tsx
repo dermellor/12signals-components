@@ -3,7 +3,7 @@ import * as React from "react";
 type InputProps = {
   size?: "sm" | "md" | "lg";
   invalid?: boolean;
-} & React.InputHTMLAttributes<HTMLInputElement>;
+} & Omit<React.InputHTMLAttributes<HTMLInputElement>, "size">;
 
 export const Input = React.forwardRef<HTMLInputElement, InputProps>(
   ({ size = "md", invalid, className, ...rest }, ref) => {
