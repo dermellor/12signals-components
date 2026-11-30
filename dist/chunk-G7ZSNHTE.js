@@ -63,4 +63,4 @@ function TabNav({ items, value, onValueChange, ariaLabel, className, style }) {
 export {
   TabNav
 };
-//# sourceMappingURL=chunk-GEY5MZII.js.map
+//# sourceMappingURL=chunk-G7ZSNHTE.js.map

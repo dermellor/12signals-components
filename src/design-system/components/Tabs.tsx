@@ -1,19 +1,37 @@
 import * as React from "react";
 
-type TabsContextType = {
+/**
+ * Segmented Control: segmentiert seitenfüllenden Content.
+ *
+ * Zweck: Filter oder Segmentierung des Contents darunter (Feed, Board,
+ * Liste, Formularabschnitt), z. B. "Alle | Produkt | Marketing" auf einem
+ * Feed oder "Story | Incident" in einem Issue-Dialog. Optional beginnt
+ * die Liste mit einem "Alle"-Eintrag, der die Auswahl aufhebt.
+ *
+ * Abgrenzung:
+ * - Navigation zwischen Bereichen/Unterseiten ("Wo lande ich", viele oder
+ *   lange Einträge, Unterstrich-Optik) → TabNav.
+ * - An- und abwählbare Kriterien-Filter eines Datensatzes (Tags mit
+ *   Editor, wie auf der Ads-Seite) → FilterBar / FilterBadge.
+ *
+ * Die CSS-Klassen heißen historisch `ds-Tabs*`; nur der Component-Name
+ * wurde in SegmentedControl umbenannt.
+ */
+
+type SegmentedControlContextType = {
   value: string;
   onChange: (v: string) => void;
 };
-const TabsCtx = React.createContext<TabsContextType | null>(null);
+const SegmentedControlCtx = React.createContext<SegmentedControlContextType | null>(null);
 
-type TabsRootProps = {
+type SegmentedControlRootProps = {
   value?: string;
   defaultValue?: string;
-  onValueChange?: (v: string) => void;
+  onValueChange?: (value: string) => void;
   children?: React.ReactNode;
 } & React.HTMLAttributes<HTMLDivElement>;
 
-function TabsRoot({ value, defaultValue, onValueChange, children, ...rest }: TabsRootProps) {
+function SegmentedControlRoot({ value, defaultValue, onValueChange, children, ...rest }: SegmentedControlRootProps) {
   const [internal, setInternal] = React.useState(defaultValue || "");
   const isControlled = value !== undefined;
   const current = isControlled ? (value as string) : internal;
@@ -22,23 +40,25 @@ function TabsRoot({ value, defaultValue, onValueChange, children, ...rest }: Tab
     onValueChange?.(v);
   };
   return (
-    <TabsCtx.Provider value={{ value: current, onChange: set }}>
+    <SegmentedControlCtx.Provider value={{ value: current, onChange: set }}>
       <div className="ds-Tabs" {...rest}>{children}</div>
-    </TabsCtx.Provider>
+    </SegmentedControlCtx.Provider>
   );
 }
 
-function TabsList({ children, ...rest }: React.HTMLAttributes<HTMLDivElement>) {
+type SegmentedControlListProps = React.HTMLAttributes<HTMLDivElement>;
+
+function SegmentedControlList({ children, ...rest }: SegmentedControlListProps) {
   return <div className="ds-TabsList" role="tablist" {...rest}>{children}</div>;
 }
 
-type TabsTriggerProps = {
+type SegmentedControlTriggerProps = {
   value: string;
   children?: React.ReactNode;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
-function TabsTrigger({ value, children, ...rest }: TabsTriggerProps) {
-  const ctx = React.useContext(TabsCtx)!;
+function SegmentedControlTrigger({ value, children, ...rest }: SegmentedControlTriggerProps) {
+  const ctx = React.useContext(SegmentedControlCtx)!;
   const selected = ctx.value === value;
   return (
     <button
@@ -55,16 +75,22 @@ function TabsTrigger({ value, children, ...rest }: TabsTriggerProps) {
   );
 }
 
-type TabsContentProps = {
+type SegmentedControlContentProps = {
   value: string;
   children?: React.ReactNode;
 } & React.HTMLAttributes<HTMLDivElement>;
 
-function TabsContent({ value, children, ...rest }: TabsContentProps) {
-  const ctx = React.useContext(TabsCtx)!;
+function SegmentedControlContent({ value, children, ...rest }: SegmentedControlContentProps) {
+  const ctx = React.useContext(SegmentedControlCtx)!;
   if (ctx.value !== value) return null;
   return <div className="ds-TabsContent" role="tabpanel" {...rest}>{children}</div>;
 }
 
-export const Tabs = Object.assign(TabsRoot, { List: TabsList, Trigger: TabsTrigger, Content: TabsContent });
+export const SegmentedControl = Object.assign(SegmentedControlRoot, {
+  List: SegmentedControlList,
+  Trigger: SegmentedControlTrigger,
+  Content: SegmentedControlContent,
+});
 
+/** @deprecated Alias für SegmentedControl (Übergangsname, wird entfernt). */
+export const Tabs = SegmentedControl;

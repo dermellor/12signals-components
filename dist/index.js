@@ -75,7 +75,7 @@ import {
 } from "./chunk-2INBPIYL.js";
 import {
   TabNav
-} from "./chunk-GEY5MZII.js";
+} from "./chunk-G7ZSNHTE.js";
 import {
   Table,
   TableBody,
@@ -88,8 +88,9 @@ import {
   TableRow
 } from "./chunk-OJ7Y6XSL.js";
 import {
+  SegmentedControl,
   Tabs
-} from "./chunk-4BWA6PBM.js";
+} from "./chunk-HNMDZ6EK.js";
 import {
   Tag,
   TagField,
@@ -155,10 +156,10 @@ import {
 } from "./chunk-U3QOVUP7.js";
 import {
   FilterBar
-} from "./chunk-SYERUUJF.js";
+} from "./chunk-W36KCIM2.js";
 import {
   FilterBadge
-} from "./chunk-6VT2LBFU.js";
+} from "./chunk-JKLQGMZX.js";
 import {
   FilterEditor
 } from "./chunk-622DIH2J.js";
@@ -314,6 +315,7 @@ export {
   PieChart,
   ROLE_FAMILIES,
   RichText,
+  SegmentedControl,
   Select,
   SelectMenu,
   SelectOption,

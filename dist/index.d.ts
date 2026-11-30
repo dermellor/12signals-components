@@ -20,7 +20,7 @@ export { Select, SelectOption } from './components/Select.js';
 export { SelectMenu, SelectMenuOption } from './components/SelectMenu.js';
 export { Table, TableBody, TableCaption, TableCell, TableContainer, TableFooter, TableHead, TableHeader, TableRow, TableStickyPosition } from './components/Table.js';
 export { MatrixColumnLabel, MatrixDrilldownMenu, MatrixDrilldownOption, MatrixDrilldownPath, MatrixDrilldownPathItem, MatrixTable, MatrixTableAction, MatrixTableBody, MatrixTableCell, MatrixTableContainer, MatrixTableHead, MatrixTableHeader, MatrixTableRow, MatrixTableShell, MatrixTableToolbar, MatrixViewControl } from './components/MatrixTable.js';
-export { Tabs } from './components/Tabs.js';
+export { SegmentedControl, Tabs } from './components/Tabs.js';
 export { Alert } from './components/Alert.js';
 export { Dialog } from './components/Dialog.js';
 export { Tooltip } from './components/Tooltip.js';

@@ -1,6 +1,6 @@
 import {
   TabNav
-} from "../chunk-GEY5MZII.js";
+} from "../chunk-G7ZSNHTE.js";
 export {
   TabNav
 };

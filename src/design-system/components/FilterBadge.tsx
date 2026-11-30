@@ -15,6 +15,18 @@ type FilterBadgeProps = {
   children?: React.ReactNode;
 };
 
+/**
+ * Kriterien-Filter-Tag (Pill) für die FilterBar.
+ *
+ * Zweck: Darstellen und Umschalten einzelner Filter-Kriterien eines
+ * Datensatzes (z. B. "nur aktive Ads" auf der Ads-Seite). Verwendet
+ * innerhalb von FilterBar — auch als SystemBadge für fertige,
+ * an-/abwählbare Kriterien.
+ *
+ * Abgrenzung: Segmentierung seitenfüllenden Contents (Feed, Board,
+ * Liste) → SegmentedControl, nicht FilterBadge. Navigation zwischen
+ * Bereichen → TabNav.
+ */
 export function FilterBadge({
   label,
   active,
