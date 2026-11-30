@@ -31,7 +31,7 @@ type SegmentedControlRootProps = {
   children?: React.ReactNode;
 } & React.HTMLAttributes<HTMLDivElement>;
 
-function SegmentedControlRoot({ value, defaultValue, onValueChange, children, ...rest }: SegmentedControlRootProps) {
+function SegmentedControlRoot({ value, defaultValue, onValueChange, children, className, ...rest }: SegmentedControlRootProps) {
   const [internal, setInternal] = React.useState(defaultValue || "");
   const isControlled = value !== undefined;
   const current = isControlled ? (value as string) : internal;
@@ -41,15 +41,15 @@ function SegmentedControlRoot({ value, defaultValue, onValueChange, children, ..
   };
   return (
     <SegmentedControlCtx.Provider value={{ value: current, onChange: set }}>
-      <div className="ds-Tabs" {...rest}>{children}</div>
+      <div className={["ds-Tabs", className].filter(Boolean).join(" ")} {...rest}>{children}</div>
     </SegmentedControlCtx.Provider>
   );
 }
 
 type SegmentedControlListProps = React.HTMLAttributes<HTMLDivElement>;
 
-function SegmentedControlList({ children, ...rest }: SegmentedControlListProps) {
-  return <div className="ds-TabsList" role="tablist" {...rest}>{children}</div>;
+function SegmentedControlList({ children, className, ...rest }: SegmentedControlListProps) {
+  return <div className={["ds-TabsList", className].filter(Boolean).join(" ")} role="tablist" {...rest}>{children}</div>;
 }
 
 type SegmentedControlTriggerProps = {
@@ -57,7 +57,7 @@ type SegmentedControlTriggerProps = {
   children?: React.ReactNode;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
-function SegmentedControlTrigger({ value, children, ...rest }: SegmentedControlTriggerProps) {
+function SegmentedControlTrigger({ value, children, className, ...rest }: SegmentedControlTriggerProps) {
   const ctx = React.useContext(SegmentedControlCtx)!;
   const selected = ctx.value === value;
   return (
@@ -66,7 +66,7 @@ function SegmentedControlTrigger({ value, children, ...rest }: SegmentedControlT
       role="tab"
       aria-selected={selected}
       data-state={selected ? "active" : "inactive"}
-      className="ds-TabsTrigger"
+      className={["ds-TabsTrigger", className].filter(Boolean).join(" ")}
       onClick={() => ctx.onChange(value)}
       {...rest}
     >
@@ -80,10 +80,10 @@ type SegmentedControlContentProps = {
   children?: React.ReactNode;
 } & React.HTMLAttributes<HTMLDivElement>;
 
-function SegmentedControlContent({ value, children, ...rest }: SegmentedControlContentProps) {
+function SegmentedControlContent({ value, children, className, ...rest }: SegmentedControlContentProps) {
   const ctx = React.useContext(SegmentedControlCtx)!;
   if (ctx.value !== value) return null;
-  return <div className="ds-TabsContent" role="tabpanel" {...rest}>{children}</div>;
+  return <div className={["ds-TabsContent", className].filter(Boolean).join(" ")} role="tabpanel" {...rest}>{children}</div>;
 }
 
 export const SegmentedControl = Object.assign(SegmentedControlRoot, {
